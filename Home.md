@@ -1,4 +1,5 @@
 🥇 
+
 Map graafina
 
 Collider ülevalt madalamaks (näeb parem välja vastu ülemist äärt)
