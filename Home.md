@@ -2,11 +2,21 @@
 
 Map graafina
 
-Collider ülevalt madalamaks (näeb parem välja vastu ülemist äärt)
-
-Sprite flippimine ei flipi collidereid :S
-
-Suvaliste itemite script
+Data elemente juurde (weapons kaustas hea spritesheet)
 
 Uued levelid
+
+Itemitele audio
+
+ASPECT RATIO
+
+Kokku võiks 5 bossi olla vähemalt
+
+Collision enemy ja mängija vahel endiselt :(
+
+
+
+
+
+
 
